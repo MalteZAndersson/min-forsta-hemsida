@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <title>Luxury Watches</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .hero {
+            height: 30rem;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("Rolex oyster.jpg");
+            background-size: cover;
+            background-position: center;
+            align-items: center;
+            padding: 3rem;
+            margin-top: 75px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: bold;
+            color: white;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: white;
+        }
+
+        .products {
+            padding: 4rem 0;
+        }
+
+        .product-card {
+            background-color: #1c1c1c;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s;
+            height: 100%;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            object-position: center center;
+            background-color: #1c1c1c;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .product-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .product-info p {
+            color: #aaa;
+        }
+
+        .pris {
+            color: #2d82c7;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        .product-btn {
+            background-color: #2d82c7;
+            color: #111;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+        }
+
+        .product-btn:hover {
+            background-color: #2d82c7;
+        }
+
+        .navbar {
+            background-color: black;
+            padding: 1.2rem 0;
+            border-bottom: 1px solid #2d82c7;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 10;
+        }
+
+        .navbar-brand {
+            font-size: 1.4rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .navbar-brand span {
+            color: #2d82c7;
+            margin-left: 5px;
+        }
+
+        .nav-link {
+            color: #ccc !important;
+            margin-left: 1.5rem;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        .nav-link:hover {
+            color: #2d82c7 !important;
+            transform: translateY(-2px);
+        }
+
+        /* Ersättning för Bootstrap 5 gap-klassen g-4 */
+        .product-column {
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+
+            
+            <a class="navbar-brand">
+                LUXURY<span>WATCHES</span>
+            </a>
+
+            
+            <button class="navbar-toggler" type="button"
+                data-toggle="collapse"
+                data-target="#mainMenu"
+                aria-controls="mainMenu"
+                aria-expanded="false"
+                aria-label="Visa meny">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            
+            <div class="collapse navbar-collapse" id="mainMenu">
+                <ul class="navbar-nav ml-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link">Collection</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link">About us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+
+<div class="jumbotron-fluid jumbotron hero">
+    <div>
+        <h1>An Investment</h1>
+        <h1>Into YOU.</h1>
+        <p>Discover timeless design. Experience luxury.</p>
+    </div>
+</div>
+
+
+<div class="container products">
+
+    <div class="text-center mb-5">
+        <h2>Our Collection</h2>
+        <p class="text-secondary">Explore our exclusive selection of watches.</p>
+    </div>
+
+    <div class="row">
+
+        
+        <div class="col-md-4 product-column">
+            <div class="product-card">
+                <img src="Klocka1.webp" alt="Rolex 1">
+
+                <div class="product-info">
+                    <h3>Rolex Oyster Perpetual</h3>
+                    <p>Classic design. Timeless elegance.</p>
+                    <div class="pris">89 000 kr</div>
+                    <button class="product-btn mt-3">Discover</button>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="col-md-4 product-column">
+            <div class="product-card">
+                <img src="Klocka2.jpg" alt="Rolex 2">
+
+                <div class="product-info">
+                    <h3>Rolex Datejust</h3>
+                    <p>Elegance in every detail.</p>
+                    <div class="pris">115 000 kr</div>
+                    <button class="product-btn mt-3">Discover</button>
+                </div>
+            </div>
+        </div>
+
+       
+        <div class="col-md-4 product-column">
+            <div class="product-card">
+                <img src="Klocka3.webp" alt="Rolex 3">
+
+                <div class="product-info">
+                    <h3>Rolex Submariner</h3>
+                    <p>Built for a timeless lifestyle.</p>
+                    <div class="pris">145 000 kr</div>
+                    <button class="product-btn mt-3">Discover</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
